@@ -8,6 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -29,7 +32,7 @@
     <!-- ══ PROFILE (sticky sidebar) ══ -->
     <aside class="profile" aria-labelledby="name">
         <figure class="portrait">
-            <img src="drinkcat.jpeg" alt="Zhongtian Sun" width="800" height="800">
+            <img src="profile.jpg" alt="Photo of Zhongtian Sun" width="600" height="600">
         </figure>
         <h1 id="name">Zhongtian Sun</h1>
         <dl class="facts">
@@ -43,9 +46,13 @@
                 </div>
                 <div class="fact fact-wide">
                     <dt>Languages</dt>
-                    <dd>Mandarin <span class="lang-note">(native)</span></dd>
-                    <dd>English <span class="lang-note">(fluent, TOEIC 965 · DET 120 · TOEFL 5)</span></dd>
-                    <dd>Japanese <span class="lang-note">(JLPT N2)</span></dd>
+                    <dd>
+                        <ul class="langs">
+                            <li><span class="lang-name">Mandarin</span> <span class="lang-detail">native</span></li>
+                            <li><span class="lang-name">English</span> <span class="lang-detail">TOEIC&nbsp;965&nbsp;· DET&nbsp;120&nbsp;· TOEFL&nbsp;5</span></li>
+                            <li><span class="lang-name">Japanese</span> <span class="lang-detail">JLPT&nbsp;N2</span></li>
+                        </ul>
+                    </dd>
                 </div>
             </dl>
     </aside>
