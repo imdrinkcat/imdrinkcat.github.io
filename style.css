@@ -260,6 +260,26 @@ a.ext::after {
 a.ext:hover { color: var(--accent-ink); text-decoration-color: var(--accent); }
 a.ext:hover::after { transform: translate(2px, -2px); }
 
+/* Projects: whole card is the click target. The title <a> stays the one real link;
+   its ::before stretches over the card (the card is the positioned ancestor).
+   Cards without a link (no a.ext) get none of this: no pointer, no hover. */
+.projects .entry:has(a.ext) { position: relative; isolation: isolate; cursor: pointer; }
+.projects .entry:has(a.ext)::before {           /* hover tint + focus ring layer, a little wider than the column */
+    content: ''; position: absolute; z-index: -1;
+    inset: 0 calc(var(--s-3) * -1);
+    transition: background-color .2s;
+}
+.projects a.ext::before { content: ''; position: absolute; inset: 0; }   /* the stretched hit area */
+.projects a.ext:focus-visible { outline: 0; }
+.projects .entry:has(a.ext:focus-visible)::before { outline: 2px solid var(--focus); outline-offset: -2px; }
+@media (hover: hover) {
+    .projects .entry:has(a.ext):hover::before { background: color-mix(in srgb, var(--paper-2) 75%, transparent); }
+    .projects .entry:has(a.ext):hover a.ext { color: var(--accent-ink); text-decoration-color: var(--accent); }
+    .projects .entry:has(a.ext):hover a.ext::after { transform: translate(2px, -2px); }
+    .projects .entry:has(a.ext):hover .thumb { border-color: var(--accent); }
+}
+.thumb { transition: border-color .2s; }
+
 /* ── Tags ── */
 .tags { display: flex; flex-wrap: wrap; gap: var(--s-1); }
 .tags li {
