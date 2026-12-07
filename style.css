@@ -162,7 +162,6 @@ h1 {
 .portrait img {
     position: relative; display: block; width: 100%; height: auto;
     aspect-ratio: 1; object-fit: cover;
-    image-rendering: pixelated;   /* keep the pixel art crisp */
     background: var(--paper-2);
 }
 
