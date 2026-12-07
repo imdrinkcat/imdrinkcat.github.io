@@ -36,19 +36,10 @@
                 <div class="fact fact-lead">
                     <dt>Academic Status</dt>
                     <dd>Postgraduate · Year 2</dd>
-                    <dd>Autumn Semester</dd>
                 </div>
                 <div class="fact">
                     <dt>Email Address</dt>
                     <dd><a href="mailto:zhongtian.sun@asagi.waseda.jp">Waseda Mail</a></dd>
-                </div>
-                <div class="fact">
-                    <dt>GitHub</dt>
-                    <dd><a href="https://github.com/imdrinkcat" target="_blank" rel="noopener noreferrer">imdrinkcat</a></dd>
-                </div>
-                <div class="fact">
-                    <dt>Nationality</dt>
-                    <dd>Chinese</dd>
                 </div>
                 <div class="fact fact-wide">
                     <dt>Languages</dt>
@@ -234,5 +225,16 @@
     </footer>
 </div>
 
+<script>
+/* Keep the sticky profile rail fully reachable on short viewports (see .profile in style.css). */
+(function () {
+    var el = document.querySelector('.profile');
+    if (!el) return;
+    function set() { el.style.setProperty('--profile-h', el.offsetHeight + 'px'); }
+    set();
+    if (window.ResizeObserver) new ResizeObserver(set).observe(el);
+    else window.addEventListener('resize', set);
+})();
+</script>
 </body>
 </html>

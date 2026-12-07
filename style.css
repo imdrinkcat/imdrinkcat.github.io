@@ -114,7 +114,16 @@ a:focus-visible, .skip-link:focus-visible {
     align-items: start;
     padding-top: 56px;
 }
-.profile { position: sticky; top: 88px; }
+.profile {
+    /* Sticky rail. If the viewport is shorter than the rail, a plain top:88px
+       would pin its top and cut off the bottom for the whole scroll. Instead
+       the pin offset goes negative so the rail scrolls until its bottom edge
+       meets the viewport bottom, then stays put (all facts reachable).
+       --profile-h is measured in the inline script; without JS it falls back
+       to a fixed 88px offset. */
+    position: sticky;
+    top: min(88px, calc(100vh - var(--profile-h, 0px) - 24px));
+}
 h1 {
     font-family: var(--serif);
     font-size: clamp(2.75rem, 4.4vw, 3.5rem);
@@ -276,8 +285,8 @@ a.ext:hover::after { transform: translate(2px, -2px); }
     }
     .portrait { grid-row: 1; grid-column: 1; margin-right: 0; max-width: 168px; }
     h1 { grid-row: 1; grid-column: 2; margin: 0 0 8px; font-size: clamp(2.5rem, 8vw, 3.5rem); }
-    .facts { grid-column: 1 / -1; margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; }
-    .fact-lead, .fact:last-child { grid-column: 1 / -1; }
+    .facts { grid-column: 1 / -1; margin-top: 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+    .fact-wide { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
     body { font-size: 1.0625rem; }
@@ -285,7 +294,7 @@ a.ext:hover::after { transform: translate(2px, -2px); }
     .profile { grid-template-columns: 1fr; }
     .portrait { grid-column: 1; grid-row: 1; max-width: 148px; margin-bottom: 8px; }
     h1 { grid-column: 1; grid-row: 2; margin: 28px 0 0; font-size: clamp(2.75rem, 14vw, 3.5rem); }
-    .facts { grid-template-columns: 1fr 1fr; gap: 0 20px; margin-top: 28px; }
+    .facts { grid-template-columns: 1fr; margin-top: 28px; }
     .grid, .grid-3, .duo { grid-template-columns: 1fr; }
     .duo { gap: 0; }
     .entry-title, .block:has(#h-publications) .entry-title, .stage-title { font-size: 1.3125rem; }
