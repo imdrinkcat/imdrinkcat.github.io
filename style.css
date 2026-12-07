@@ -297,8 +297,9 @@ a.ext:hover::after { transform: translate(2px, -2px); }
 }
 
 /* research interests */
-.interests { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-1); }
+.interests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
 .interests li {
+    display: flex; align-items: center;      /* equal-height cells, text vertically centred */
     font-size: var(--fs-sm); line-height: 1.2;
     padding: 5px var(--s-3) 6px;
     border: 1px solid var(--rule);
@@ -421,6 +422,9 @@ a.ext:hover::after { transform: translate(2px, -2px); }
     .langs { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-5); }
     .lang-name, .lang-detail { display: inline; }
     .lang-detail { margin-left: var(--s-2); }
+}
+@media (max-width: 760px) {
+    .interests { grid-template-columns: 1fr; }   /* chips would wrap to two lines below this */
 }
 @media (max-width: 640px) {
     body { font-size: .96875rem; }   /* 15.5px */
