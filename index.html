@@ -24,14 +24,15 @@
     </div>
 </header>
 
-<div class="wrap">
+<div class="wrap layout">
 
-    <!-- ══ HERO / PROFILE ══ -->
-    <section class="hero" aria-labelledby="name">
-        <div class="hero-text">
-            <h1 id="name">Zhongtian Sun</h1>
-
-            <dl class="facts">
+    <!-- ══ PROFILE (sticky sidebar) ══ -->
+    <aside class="profile" aria-labelledby="name">
+        <figure class="portrait">
+            <img src="drinkcat.jpeg" alt="Zhongtian Sun" width="800" height="800">
+        </figure>
+        <h1 id="name">Zhongtian Sun</h1>
+        <dl class="facts">
                 <div class="fact fact-lead">
                     <dt>Academic Status</dt>
                     <dd>Postgraduate · Year 2</dd>
@@ -56,12 +57,7 @@
                     <dd>Japanese <span class="lang-note">(JLPT N2)</span></dd>
                 </div>
             </dl>
-        </div>
-
-        <figure class="portrait">
-            <img src="drinkcat.jpeg" alt="Zhongtian Sun" width="800" height="800">
-        </figure>
-    </section>
+    </aside>
 
 <main id="main">
 
@@ -106,7 +102,7 @@
 
     <section class="block" aria-labelledby="h-research">
         <h2 id="h-research">Research Projects</h2>
-        <ul class="entries">
+        <ul class="entries grid grid-3">
                 <li class="entry">
                     <h3 class="entry-title">Lightweight On-device VLMs for Robots</h3>
                     <div class="entry-body">
@@ -133,7 +129,7 @@
 
     <section class="block" aria-labelledby="h-projects">
         <h2 id="h-projects">Projects</h2>
-        <ul class="entries">
+        <ul class="entries grid">
                 <li class="entry">
                     <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/nekopost" target="_blank" rel="noopener noreferrer">nekopost</a></h3>
                     <div class="entry-body">
@@ -194,6 +190,7 @@
         </ul>
     </section>
 
+    <div class="duo">
     <section class="block" aria-labelledby="h-awards">
         <h2 id="h-awards">Scholarships &amp; Awards</h2>
         <ul class="entries">
@@ -225,13 +222,16 @@
                 </li>
         </ul>
     </section>
+    </div>
 
 </main>
 
-<footer class="site-footer">
-    <p>© 2026 Zhongtian Sun</p>
-</footer>
+</div>
 
+<div class="wrap">
+    <footer class="site-footer">
+        <p>© 2026 Zhongtian Sun</p>
+    </footer>
 </div>
 
 </body>
