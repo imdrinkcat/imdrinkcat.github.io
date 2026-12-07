@@ -3,290 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
     <title>Zhongtian Sun - Personal Homepage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="top-bar">
-    <span class="top-bar-title">Academic Page</span>
-    <a class="top-bar-link" href="https://github.com/imdrinkcat" target="_blank" rel="noopener noreferrer">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        imdrinkcat
-    </a>
+    <div class="wrap top-bar-inner">
+        <span class="top-bar-title">Academic Page</span>
+        <a class="top-bar-link" href="https://github.com/imdrinkcat" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            imdrinkcat
+        </a>
+    </div>
 </header>
 
-<div class="page-wrapper">
+<div class="wrap layout">
 
-    <!-- ══ LEFT SIDEBAR ══ -->
-    <aside class="sidebar">
-        <img class="avatar" src="drinkcat.jpeg" alt="Zhongtian Sun">
-        <div class="profile-name">Zhongtian Sun</div>
-        <div class="profile-divider"></div>
-        <div class="profile-section">
-            <div class="profile-label">Email Address</div>
-            <div class="profile-value"><a href="mailto:zhongtian.sun@asagi.waseda.jp">Waseda Mail</a></div>
-        </div>
-        <div class="profile-section">
-            <div class="profile-label">GitHub</div>
-            <div class="profile-value"><a href="https://github.com/imdrinkcat" target="_blank" rel="noopener noreferrer">imdrinkcat</a></div>
-        </div>
-        <div class="profile-section">
-            <div class="profile-label">Nationality</div>
-            <div class="profile-value">Chinese</div>
-        </div>
-        <div class="profile-section">
-            <div class="profile-label">Academic Status</div>
-            <div class="profile-value">Postgraduate · Year 2</div>
-            <div class="profile-value">Autumn Semester</div>
-        </div>
-        <div class="profile-section">
-            <div class="profile-label">Languages</div>
-            <div class="profile-value">Mandarin <span class="lang-note">(native)</span></div>
-            <div class="profile-value">English <span class="lang-note">(fluent, TOEIC 965 · DET 120 · TOEFL 5)</span></div>
-            <div class="profile-value">Japanese <span class="lang-note">(JLPT N2)</span></div>
-        </div>
+    <!-- ══ PROFILE (sticky sidebar) ══ -->
+    <aside class="profile" aria-labelledby="name">
+        <figure class="portrait">
+            <img src="drinkcat.jpeg" alt="Zhongtian Sun" width="800" height="800">
+        </figure>
+        <h1 id="name">Zhongtian Sun</h1>
+        <dl class="facts">
+                <div class="fact fact-lead">
+                    <dt>Academic Status</dt>
+                    <dd>Postgraduate · Year 2</dd>
+                    <dd>Autumn Semester</dd>
+                </div>
+                <div class="fact">
+                    <dt>Email Address</dt>
+                    <dd><a href="mailto:zhongtian.sun@asagi.waseda.jp">Waseda Mail</a></dd>
+                </div>
+                <div class="fact">
+                    <dt>GitHub</dt>
+                    <dd><a href="https://github.com/imdrinkcat" target="_blank" rel="noopener noreferrer">imdrinkcat</a></dd>
+                </div>
+                <div class="fact">
+                    <dt>Nationality</dt>
+                    <dd>Chinese</dd>
+                </div>
+                <div class="fact fact-wide">
+                    <dt>Languages</dt>
+                    <dd>Mandarin <span class="lang-note">(native)</span></dd>
+                    <dd>English <span class="lang-note">(fluent, TOEIC 965 · DET 120 · TOEFL 5)</span></dd>
+                    <dd>Japanese <span class="lang-note">(JLPT N2)</span></dd>
+                </div>
+            </dl>
     </aside>
 
-    <!-- ══ CENTER: MAIN ══ -->
-    <main class="col-main">
+<main id="main">
 
-        <section>
-            <h2>Education Timeline</h2>
-            <div class="timeline">
+    <section class="block" aria-labelledby="h-education">
+        <h2 id="h-education">Education Timeline</h2>
+        <ol class="timeline">
+            <li class="stage current">
+                <div class="stage-meta">
+                    <span class="badge">Postgraduate</span>
+                    <span class="period">Oct. 2025 - Sept. 2027</span>
+                </div>
+                <h3 class="stage-title">Master of Engineering · Mobile Robotics Platform Lab (Prof. Hashimoto)</h3>
+                <p class="stage-sub">Graduate School of IPS, Waseda University · Fukuoka, JAPAN</p>
+            </li>
+            <li class="stage">
+                <div class="stage-meta">
+                    <span class="badge">Undergraduate</span>
+                    <span class="period">Sept. 2022 - July 2026</span>
+                </div>
+                <h3 class="stage-title">Computer Science and Technology</h3>
+                <p class="stage-sub">Beijing Institute of Technology · Beijing, CHINA</p>
+            </li>
+        </ol>
+    </section>
 
-                <div class="timeline-item">
-                    <div class="timeline-dot amber"></div>
-                    <div class="card">
-                        <div class="card-header">
-                            <span class="badge amber">Postgraduate</span>
-                            <span class="period">Oct. 2025 - Sept. 2027</span>
-                        </div>
-                        <div class="card-title">Master of Engineering · Mobile Robotics Platform Lab (Prof. Hashimoto)</div>
-                        <div class="card-sub">Graduate School of IPS, Waseda University · Fukuoka, JAPAN</div>
+    <section class="block" aria-labelledby="h-interests">
+        <h2 id="h-interests">Research Interests</h2>
+        <ul class="interests">
+            <li>Computer Architecture</li><li>Image Processing</li><li>Deep Learning Integration</li><li>On-device Vision-Language Models for Robots</li><li>Visual-Token Compression for Long Video</li><li>World-Model Prediction</li><li>Biped Robot Locomotion</li><li>Human-Robot Handover</li>
+        </ul>
+    </section>
+
+    <section class="block" aria-labelledby="h-publications">
+        <h2 id="h-publications">Publications</h2>
+        <ul class="entries">
+            <li class="entry">
+                <h3 class="entry-title">BDFusion: Diffusion-Based All-in-One Framework for Visible-Infrared Image Fusion under Blind Degradations</h3>
+                <div class="entry-body"><p>Third author; presenter. <em>IEEE ROBIO 2026</em> (Accepted)</p></div>
+            </li>
+        </ul>
+    </section>
+
+    <section class="block" aria-labelledby="h-research">
+        <h2 id="h-research">Research Projects</h2>
+        <ul class="entries grid grid-3">
+                <li class="entry">
+                    <h3 class="entry-title">Lightweight On-device VLMs for Robots</h3>
+                    <div class="entry-body">
+                        <p>Deploying lightweight vision-language models on robot hardware.</p>
+                        <ul class="tags" aria-label="Tags"><li>VLM</li><li>Robotics</li></ul>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="card">
-                        <div class="card-header">
-                            <span class="badge">Undergraduate</span>
-                            <span class="period">Sept. 2022 - July 2026</span>
-                        </div>
-                        <div class="card-title">Computer Science and Technology</div>
-                        <div class="card-sub">Beijing Institute of Technology · Beijing, CHINA</div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title">Visual-Token Compression for Long Video</h3>
+                    <div class="entry-body">
+                        <p>Compressing visual tokens for long-video understanding via world-model prediction.</p>
+                        <ul class="tags" aria-label="Tags"><li>World Model</li><li>Video Understanding</li></ul>
                     </div>
-                </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title">MEVITA Biped Robot Locomotion</h3>
+                    <div class="entry-body">
+                        <p>Locomotion research on the MEVITA biped robot.</p>
+                        <ul class="tags" aria-label="Tags"><li>Biped Robot</li><li>Locomotion</li></ul>
+                    </div>
+                </li>
+        </ul>
+    </section>
 
-            </div>
-        </section>
+    <section class="block" aria-labelledby="h-projects">
+        <h2 id="h-projects">Projects</h2>
+        <ul class="entries grid">
+                <li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/nekopost" target="_blank" rel="noopener noreferrer">nekopost</a></h3>
+                    <div class="entry-body">
+                        <p>A tiny self-hosted gateway that relays SMS, alerts, and script output from phones and servers to Telegram, with an Android client and an optional email copy.</p>
+                        <ul class="tags" aria-label="Tags"><li>Go</li><li>SQLite</li><li>Kotlin</li><li>Android</li><li>Telegram Bot</li><li>Self-hosted</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/cardify" target="_blank" rel="noopener noreferrer">Cardify</a>
+                        · <a class="ext" href="https://imdrinkcat.github.io/cardify/" target="_blank" rel="noopener noreferrer">Showcase</a></h3>
+                    <div class="entry-body">
+                        <p>A pocket Spotify remote for the M5Stack CardputerZero that lets you control playback, browse your queue and playlists, search, and switch devices.</p>
+                        <ul class="tags" aria-label="Tags"><li>Python</li><li>Spotify</li><li>CardputerZero</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/doc2podcast" target="_blank" rel="noopener noreferrer">doc2podcast</a></h3>
+                    <div class="entry-body">
+                        <p>A document-to-podcast auto-generation system based on large language models, supporting long-document parsing, multi-role dialogue script generation, and speech synthesis.</p>
+                        <ul class="tags" aria-label="Tags"><li>Python</li><li>Flask</li><li>LLM</li><li>xTTS</li><li>Graduation Thesis</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title">Compiler Front - End</h3>
+                    <div class="entry-body">
+                        <p>Lexer, parser, and semantic analyzer for a C-subset language.</p>
+                        <ul class="tags" aria-label="Tags"><li>C</li><li>Flex/Bison</li><li>Compiler</li><li>Course Project</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/game2048-masm32" target="_blank" rel="noopener noreferrer">Game 2048 - MASM32</a></h3>
+                    <div class="entry-body">
+                        <p>A 2048 game written by MASM32. Apart from the UI interface, it was entirely written in assembly language.</p>
+                        <ul class="tags" aria-label="Tags"><li>Assembly</li><li>Game</li><li>Course Project</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/CardSyncElite" target="_blank" rel="noopener noreferrer">Card Sync Elite</a></h3>
+                    <div class="entry-body">
+                        <p>SD Card Copy Tool, supporting multiple backup schemes and categorized backups.</p>
+                        <ul class="tags" aria-label="Tags"><li>Java</li><li>Course Project</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title">RoboMaster Embedded System</h3>
+                    <div class="entry-body">
+                        <p>Embedded system development for RoboMaster robots.</p>
+                        <ul class="tags" aria-label="Tags"><li>C++</li><li>STM32</li><li>FreeRTOS</li><li>CAN</li></ul>
+                    </div>
+                </li>
+<li class="entry">
+                    <h3 class="entry-title"><a class="ext" href="https://github.com/imdrinkcat/easy2use-dfss" target="_blank" rel="noopener noreferrer">easy2use-dfss</a></h3>
+                    <div class="entry-body">
+                        <p>A lightweight distributed file storage system built with Python, Flask, and SQLite, supporting file chunking, node heartbeats, metadata management, and multi-replica storage.</p>
+                        <ul class="tags" aria-label="Tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>Distributed Systems</li></ul>
+                    </div>
+                </li>
+        </ul>
+    </section>
 
-        <section>
-            <h2>Research Interests</h2>
-            <div class="card">
-                <div class="tag-group">
-                    <span class="tag">Computer Architecture</span>
-                    <span class="tag">Image Processing</span>
-                    <span class="tag">Deep Learning Integration</span>
-                    <span class="tag">On-device Vision-Language Models for Robots</span>
-                    <span class="tag">Visual-Token Compression for Long Video</span>
-                    <span class="tag">World-Model Prediction</span>
-                    <span class="tag">Biped Robot Locomotion</span>
-                    <span class="tag">Human-Robot Handover</span>
-                </div>
-            </div>
-        </section>
+    <div class="duo">
+    <section class="block" aria-labelledby="h-awards">
+        <h2 id="h-awards">Scholarships &amp; Awards</h2>
+        <ul class="entries">
+                <li class="entry">
+                    <h3 class="entry-title">MEXT Scholarship</h3>
+                    <div class="entry-body"><p>Japanese Government (Monbukagakusho)</p></div>
+                </li>
+                <li class="entry">
+                    <h3 class="entry-title">50% Tuition Waiver</h3>
+                    <div class="entry-body"><p>Waseda University</p></div>
+                </li>
+        </ul>
+    </section>
 
-        <section>
-            <h2>Publications</h2>
-            <div class="card">
-                <ul class="proj-list">
-                    <li>
-                        <div class="proj-name">BDFusion: Diffusion-Based All-in-One Framework for Visible-Infrared Image Fusion under Blind Degradations</div>
-                        <div class="proj-desc">Third author; presenter. <em>IEEE ROBIO 2026</em> (Accepted)</div>
-                    </li>
-                </ul>
-            </div>
-        </section>
+    <section class="block" aria-labelledby="h-experience">
+        <h2 id="h-experience">Experience</h2>
+        <ul class="entries">
+                <li class="entry">
+                    <h3 class="entry-title">Official Referee</h3>
+                    <div class="entry-body"><p>China National Robocon Competition</p></div>
+                </li>
+                <li class="entry">
+                    <h3 class="entry-title">Team Member</h3>
+                    <div class="entry-body"><p>COMAP's MCM/ICM</p></div>
+                </li>
+                <li class="entry">
+                    <h3 class="entry-title">Team Member</h3>
+                    <div class="entry-body"><p>DJI RoboMaster University Championship (RMUC)</p></div>
+                </li>
+        </ul>
+    </section>
+    </div>
 
-        <section>
-            <h2>Research Projects</h2>
-            <div class="card">
-                <ul class="proj-list">
-                    <li>
-                        <div class="proj-name">Lightweight On-device VLMs for Robots</div>
-                        <div class="proj-desc">Deploying lightweight vision-language models on robot hardware.</div>
-                        <div class="proj-tags"><span class="ptag">VLM</span><span class="ptag">Robotics</span></div>
-                    </li>
-                    <li>
-                        <div class="proj-name">Visual-Token Compression for Long Video</div>
-                        <div class="proj-desc">Compressing visual tokens for long-video understanding via world-model prediction.</div>
-                        <div class="proj-tags"><span class="ptag">World Model</span><span class="ptag">Video Understanding</span></div>
-                    </li>
-                    <li>
-                        <div class="proj-name">MEVITA Biped Robot Locomotion</div>
-                        <div class="proj-desc">Locomotion research on the MEVITA biped robot.</div>
-                        <div class="proj-tags"><span class="ptag">Biped Robot</span><span class="ptag">Locomotion</span></div>
-                    </li>
-                </ul>
-            </div>
-        </section>
+</main>
 
-        <section>
-            <h2>Projects</h2>
-            <div class="card">
-                <ul class="proj-list">
-                    <li>
-                        <div class="proj-name"><a class="proj-link" href="https://github.com/imdrinkcat/nekopost" target="_blank" rel="noopener noreferrer">nekopost</a></div>
-                        <div class="proj-desc">A tiny self-hosted gateway that relays SMS, alerts, and script output from phones and servers to Telegram, with an Android client and an optional email copy.</div>
-                        <div class="proj-tags">
-                            <span class="ptag">Go</span>
-                            <span class="ptag">SQLite</span>
-                            <span class="ptag">Kotlin</span>
-                            <span class="ptag">Android</span>
-                            <span class="ptag">Telegram Bot</span>
-                            <span class="ptag">Self-hosted</span>
-                        </div>
-                    </li>
+</div>
 
-                    <li>
-                        <div class="proj-name">
-                            <a class="proj-link" href="https://github.com/imdrinkcat/cardify" target="_blank" rel="noopener noreferrer">Cardify</a>
-                            · <a class="proj-link" href="https://imdrinkcat.github.io/cardify/" target="_blank" rel="noopener noreferrer">Showcase</a>
-                        </div>
-                        <div class="proj-desc">A pocket Spotify remote for the M5Stack CardputerZero that lets you control playback, browse your queue and playlists, search, and switch devices.</div>
-                        <div class="proj-tags">
-                            <span class="ptag">Python</span>
-                            <span class="ptag">Spotify</span>
-                            <span class="ptag">CardputerZero</span>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="proj-name"><a class="proj-link" href="https://github.com/imdrinkcat/doc2podcast" target="_blank" rel="noopener noreferrer">doc2podcast</a></div>
-                        <div class="proj-desc">A document-to-podcast auto-generation system based on large language models, supporting long-document parsing, multi-role dialogue script generation, and speech synthesis.</div>
-                        <div class="proj-tags">
-                            <span class="ptag">Python</span>
-                            <span class="ptag">Flask</span>
-                            <span class="ptag">LLM</span>
-                            <span class="ptag">xTTS</span>
-                            <span class="ptag">Graduation Thesis</span>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="proj-name">Compiler Front - End</div>
-                        <div class="proj-desc">Lexer, parser, and semantic analyzer for a C-subset language.</div>
-                        <div class="proj-tags">
-                            <span class="ptag">C</span>
-                            <span class="ptag">Flex/Bison</span>
-                            <span class="ptag">Compiler</span>
-                            <span class="ptag">Course Project</span>
-                        </div>
-                    </li>
-                    
-                    <li>
-                        <div class="proj-name"><a class="proj-link" href="https://github.com/imdrinkcat/game2048-masm32" target="_blank" rel="noopener noreferrer">Game 2048 - MASM32</a></div>
-                        <div class="proj-desc">
-                            A 2048 game written by MASM32. Apart from the UI interface, it was entirely written in assembly language.
-                        </div>
-                        <div class="proj-tags">
-                            <span class="ptag">Assembly</span>
-                            <span class="ptag">Game</span>
-                            <span class="ptag">Course Project</span>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="proj-name"><a class="proj-link" href="https://github.com/imdrinkcat/CardSyncElite" target="_blank" rel="noopener noreferrer">Card Sync Elite</a></div>
-                        <div class="proj-desc">
-                            SD Card Copy Tool, supporting multiple backup schemes and categorized backups.
-                        </div>
-                        <div class="proj-tags">
-                            <span class="ptag">Java</span>
-                            <span class="ptag">Course Project</span>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="proj-name">RoboMaster Embedded System</div>
-                        <div class="proj-desc">
-                            Embedded system development for RoboMaster robots.
-                        </div>
-                        <div class="proj-tags">
-                            <span class="ptag">C++</span>
-                            <span class="ptag">STM32</span>
-                            <span class="ptag">FreeRTOS</span>
-                            <span class="ptag">CAN</span>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="proj-name"><a class="proj-link" href="https://github.com/imdrinkcat/easy2use-dfss" target="_blank" rel="noopener noreferrer">easy2use-dfss</a></div>
-                        <div class="proj-desc">A lightweight distributed file storage system built with Python, Flask, and SQLite, supporting file chunking, node heartbeats, metadata management, and multi-replica storage.</div>
-                        <div class="proj-tags">
-                            <span class="ptag">Python</span>
-                            <span class="ptag">Flask</span>
-                            <span class="ptag">SQLite</span>
-                            <span class="ptag">Distributed Systems</span>
-                        </div>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- ══ RIGHT: AUXILIARY ══ -->
-    <aside class="col-right">
-
-        <section>
-            <h2>Scholarships &amp; Awards</h2>
-            <div class="card">
-                <ul class="exp-list">
-                    <li>
-                        <span class="exp-role">MEXT Scholarship</span>
-                        <span class="exp-event">Japanese Government (Monbukagakusho)</span>
-                    </li>
-
-                    <li>
-                        <span class="exp-role">50% Tuition Waiver</span>
-                        <span class="exp-event">Waseda University</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <section>
-            <h2>Experience</h2>
-            <div class="card">
-                <ul class="exp-list">
-                    <li>
-                        <span class="exp-role">Official Referee</span>
-                        <span class="exp-event">China National Robocon Competition</span>
-                    </li>
-
-                    <li>
-                        <span class="exp-role">Team Member</span>
-                        <span class="exp-event">COMAP's MCM/ICM</span>
-                    </li>
-
-                    <li>
-                        <span class="exp-role">Team Member</span>
-                        <span class="exp-event">DJI RoboMaster University Championship (RMUC)</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-    </aside>
-
-</div><!-- /page-wrapper -->
-
-<footer>
-    <p>© 2026 Zhongtian Sun</p>
-</footer>
+<div class="wrap">
+    <footer class="site-footer">
+        <p>© 2026 Zhongtian Sun</p>
+    </footer>
+</div>
 
 </body>
 </html>
