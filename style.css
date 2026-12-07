@@ -196,14 +196,12 @@ h2 {
 .entry:last-child { border-bottom: 0; padding-bottom: 0; }
 .entry-title { font-size: var(--fs-h3); line-height: 1.25; letter-spacing: -0.01em; text-wrap: pretty; }
 .entry-body { margin-top: var(--s-1); }
-.entry-body p { color: var(--ink); }
 .entry-body p + .tags { margin-top: var(--s-2); }
-.entry-body em { font-style: italic; }
 .block:has(#h-publications) .entry-title { font-size: var(--fs-h3-lg); }
 
 /* two-up / three-up grids for project lists (no boxes, just rules) */
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--s-6); }
-.grid .entry, .grid .entry:first-child, .grid .entry:last-child {
+.grid .entry {
     padding: var(--s-3) 0 var(--s-4); border-bottom: 0; border-top: 1px solid var(--rule);
 }
 .grid .entry-body p { font-size: var(--fs-sm); line-height: 1.45; }
@@ -316,7 +314,7 @@ a.ext:hover::after { transform: translate(2px, -2px); }
     .facts { grid-template-columns: 1fr; margin-top: var(--s-3); }
     .grid, .grid-3 { grid-template-columns: 1fr; }
     .entry-title, .block:has(#h-publications) .entry-title, .stage-title { font-size: 1.125rem; }
-        .stage { padding-left: var(--s-5); }
+    .stage { padding-left: var(--s-5); }
     .block { padding-bottom: var(--s-5); }
 }
 
