@@ -302,9 +302,8 @@ a.ext:hover::after { transform: translate(2px, -2px); }
     font-size: var(--fs-sm); line-height: 1.2;
     padding: 5px var(--s-3) 6px;
     border: 1px solid var(--rule);
-    transition: border-color .2s, background-color .2s;
+    transition: border-color .18s ease, background-color .18s ease;
 }
-.interests li:hover { border-color: var(--accent); background: var(--accent-bg); }
 
 /* ── Education timeline ── */
 .timeline { position: relative; }
@@ -330,6 +329,62 @@ a.ext:hover::after { transform: translate(2px, -2px); }
 .period { font-family: var(--sans); font-size: .8125rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .stage-title { font-size: var(--fs-h3-lg); line-height: 1.25; letter-spacing: -0.01em; text-wrap: pretty; }
 .stage-sub { margin-top: 2px; color: var(--ink-2); font-size: var(--fs-sm); }
+
+/* ── Hover language ────────────────────────────────────────────
+   One quiet vocabulary everywhere: a soft paper-2 tint layer (a little wider
+   than the column, so text never shifts), an accent hairline / border, and
+   at most a 2px arrow nudge. ~180ms ease. Pointer devices only, so phones
+   never get a sticky hover. Cards without links look identical to before
+   (no pointer, no arrow, no underline): the hover is purely visual. */
+:root { --hover-t: .18s ease; --hover-tint: color-mix(in srgb, var(--paper-2) 75%, transparent); }
+
+/* Education: the whole row is the link (same stretched-link pattern as project cards) */
+.stage:has(a.ext) { isolation: isolate; cursor: pointer; }
+.stage a.ext::before { content: ''; position: absolute; inset: 0; }
+.stage a.ext:focus-visible { outline: 0; }
+.stage::after {                          /* tint + focus-ring layer, clear of the timeline line and node */
+    content: ''; position: absolute; z-index: -1;
+    top: -6px; bottom: calc(var(--s-4) - 6px); left: calc(var(--s-5) - var(--s-3)); right: calc(var(--s-3) * -1);
+    transition: background-color var(--hover-t), box-shadow var(--hover-t);
+}
+.stage:last-child::after { bottom: -6px; }
+.stage:has(a.ext:focus-visible)::after { outline: 2px solid var(--focus); outline-offset: -2px; }
+.stage::before { transition: border-color var(--hover-t), background-color var(--hover-t), box-shadow var(--hover-t); }
+
+/* Experience / Awards / Publications / Research Projects: tint + accent hairline, no link affordance */
+.block:not(:has(#h-projects)) .entry { position: relative; isolation: isolate; }
+.block:not(:has(#h-projects)) .entry::before {
+    content: ''; position: absolute; z-index: -1; inset: -1px calc(var(--s-3) * -1) 0;
+    box-shadow: inset 0 1px 0 transparent;
+    transition: background-color var(--hover-t), box-shadow var(--hover-t);
+}
+
+/* Profile column */
+.fact a { transition: color var(--hover-t), text-decoration-color var(--hover-t), text-underline-offset var(--hover-t); }
+.top-bar-link, .top-bar-link svg { transition: color var(--hover-t), transform var(--hover-t); }
+.portrait::before { transition: transform var(--hover-t); }
+
+@media (hover: hover) {
+    .stage:has(a.ext):hover::after { background: var(--hover-tint); box-shadow: inset 2px 0 0 var(--accent); }
+    .stage:has(a.ext):hover a.ext { color: var(--accent-ink); text-decoration-color: var(--accent); }
+    .stage:has(a.ext):hover a.ext::after { transform: translate(2px, -2px); }
+    .stage:has(a.ext):hover::before { border-color: var(--accent); background: var(--accent-bg); }
+    .stage.current:has(a.ext):hover::before { background: var(--accent); box-shadow: 0 0 0 3px var(--accent-bg); }
+
+    .interests li:hover { border-color: var(--accent); background: var(--accent-bg); }
+
+    .block:not(:has(#h-projects)) .entry:hover::before { background: var(--hover-tint); box-shadow: inset 0 1px 0 var(--accent); }
+
+    .fact a:hover { color: var(--accent); text-decoration-color: var(--accent); text-underline-offset: .3em; }
+    .top-bar-link:hover svg { transform: scale(1.1); }
+    .portrait:hover::before { transform: translate(var(--s-2), var(--s-2)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+    a.ext::after, .top-bar-link svg, .portrait::before { transform: none !important; }
+    .portrait::before { transform: translate(var(--s-3), var(--s-3)) !important; }
+}
 
 /* ── Footer ── */
 .site-footer {
